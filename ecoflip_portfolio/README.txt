@@ -1,10 +1,16 @@
-MUHAMMED NAS P — ECOFLIP PORTFOLIO
+MUHAMMED NAS P — DEVELOPER PORTFOLIO (DESIGNNEST + ECOFLIP)
 
-1. Extract the ZIP file.
-2. Open index.html in Chrome, Edge, or Firefox.
+1. Open index.html in Chrome, Edge, or Firefox (Obsidian Noir & Champagne Gold edition with Constellation Canvas, Live Terminal & Dark/Light toggle; serve via VS Code Live Server on port 5501).
+2. Saved snapshots:
+   - index.aurora.html — Aurora & Kinetic Bento (Midnight Slate Dark/Light) edition.
+   - index.midnight-slate.html — Midnight Slate & Electric Cyan/Indigo (Dark/Light) edition.
 3. Keep the assets folder beside index.html.
-4. The CV PDF is included at assets/Muhammed_Nas_CV.pdf and is linked from the View CV button.
+4. Included assets:
+   - assets/Muhammed_Nas_CV.pdf — Linked from Resume / View CV buttons.
+   - assets/data-science-python-certificate.jpg — Viewable in the Experience & Credentials section.
+   - assets/designnest/ — Rendered UI previews & material catalogue swatches for DesignNest.
+   - assets/*.jpg — Interface screenshots for EcoFlip.
 
-The portfolio includes CV-based technical skills, professional experience, internship experience, certification, languages, soft skills, and the existing detailed EcoFlip case study with screenshots. EcoFlip project details have been retained.
+The portfolio covers CV-based skills, Foximize Technologies & I Net Infotech internships, certification, education, and full interactive case studies for both DesignNest (Django 6.1 + Google Gemini AI) and EcoFlip (MERN + TensorFlow CNN).
 
-Some fonts, icons, and Bootstrap assets load from CDNs and therefore require an internet connection.
+Some fonts, icons, and Bootstrap assets load from CDNs and require an internet connection.
